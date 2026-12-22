@@ -4,4 +4,4 @@ Werkzeug==3.1.8
 Jinja2==3.1.6
 psycopg2==2.9.12
 requests==2.32.4
-urllib3==1.26.19
+urllib3==2.8.0
